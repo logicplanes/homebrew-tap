@@ -1,28 +1,28 @@
 class Kaeso < Formula
   desc "One command for every Kaeso instance you use"
   homepage "https://kaeso.app"
-  version "0.12.4"
+  version "0.12.5"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/logicplanes/kaeso/releases/download/v0.12.4/kaeso-0.12.4-aarch64-apple-darwin.tar.gz"
-      sha256 "6a8612557305177d176b6b676814a16882d9e7fc4c535ca6ff0ba585d193e647"
+      url "https://github.com/logicplanes/kaeso/releases/download/v0.12.5/kaeso-0.12.5-aarch64-apple-darwin.tar.gz"
+      sha256 "69d526d97c55c80e142a2ddd785334d0111e41073fce2cb6bdb5a44f87c59f4b"
     end
     on_intel do
-      url "https://github.com/logicplanes/kaeso/releases/download/v0.12.4/kaeso-0.12.4-x86_64-apple-darwin.tar.gz"
-      sha256 "a323464767a542ff0c1c18a507bd42667a0a66c457b6f34ab7618e45ee2362cd"
+      url "https://github.com/logicplanes/kaeso/releases/download/v0.12.5/kaeso-0.12.5-x86_64-apple-darwin.tar.gz"
+      sha256 "10eb71b484e83daa4978ab54b6cb58cd87d34645579f2c402ee73a908bfcb7b4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/logicplanes/kaeso/releases/download/v0.12.4/kaeso-0.12.4-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "5d48322658b93b3ccf0b7036e1d23d5e16d41f9bc66e27d89cfb8b936f5f70ec"
+      url "https://github.com/logicplanes/kaeso/releases/download/v0.12.5/kaeso-0.12.5-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "926708f6dee8609cc479f7ba2bd4d25719ad486544152af33baf1deccde5018f"
     end
     on_intel do
-      url "https://github.com/logicplanes/kaeso/releases/download/v0.12.4/kaeso-0.12.4-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "951e6f2bcd8ab9f6b726d4b3eb39540ca435f87920349a5b40dc3cce6accacd2"
+      url "https://github.com/logicplanes/kaeso/releases/download/v0.12.5/kaeso-0.12.5-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "582305a1d7d1a8ad1b62ce61d36f44566d4027991d07eaf4b77403b40466a1f9"
     end
   end
 
